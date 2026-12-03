@@ -1,6 +1,6 @@
 {
   "format": "shensi-public-extension-catalog-v1",
-  "publishedAt": "2026-11-28T04:39:36.680Z",
+  "publishedAt": "2026-12-03T07:01:11.810Z",
   "items": [
     {
       "pluginId": "thirdparty.browser",
@@ -1526,11 +1526,138 @@
         "ui"
       ],
       "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugins/releases/download/plugin-thirdparty.calendar-v1.0.5/thirdparty.calendar-1.0.5.plugin.json"
+    },
+    {
+      "pluginId": "thirdparty.browser",
+      "name": "浏览器",
+      "version": "0.1.78",
+      "hostVersion": "0.1.0",
+      "packageFormat": "shensi-native-extension-v1",
+      "repository": "wu798998264-crypto/shensi-plugin-browser",
+      "sha256": "60c3cf52459036e593dc262bcfd0f28c069a61848c3bf4a2410ba68278b0119a",
+      "sizeBytes": 183027,
+      "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugins/releases/download/plugin-thirdparty.browser-v0.1.78/thirdparty.browser-0.1.78.plugin.json"
+    },
+    {
+      "pluginId": "thirdparty.novel-publisher",
+      "name": "小说发布",
+      "version": "0.1.78",
+      "hostVersion": "0.1.0",
+      "packageFormat": "shensi-native-extension-v1",
+      "repository": "wu798998264-crypto/shensi-plugin-novel-publisher",
+      "sha256": "764f0055b18f26a7de0f6b19649c3887485f1cfb23a10d59bbafd4c60f36754d",
+      "sizeBytes": 241505,
+      "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugins/releases/download/plugin-thirdparty.novel-publisher-v0.1.78/thirdparty.novel-publisher-0.1.78.plugin.json"
+    },
+    {
+      "pluginId": "thirdparty.glyph-workshop",
+      "name": "文字工坊",
+      "version": "0.1.78",
+      "hostVersion": "0.1.0",
+      "packageFormat": "shensi-native-extension-v1",
+      "repository": "wu798998264-crypto/shensi-plugin-glyph-workshop",
+      "sha256": "8e10714da352e46883447a82a1cca1dc904003d63c30e45ef608d10bb97c2d0c",
+      "sizeBytes": 117705,
+      "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugins/releases/download/plugin-thirdparty.glyph-workshop-v0.1.78/thirdparty.glyph-workshop-0.1.78.plugin.json"
+    },
+    {
+      "pluginId": "thirdparty.text-reader",
+      "name": "文档朗读",
+      "version": "0.1.78",
+      "hostVersion": "0.1.0",
+      "packageFormat": "shensi-native-extension-v1",
+      "repository": "wu798998264-crypto/shensi-plugin-text-reader",
+      "sha256": "8d051967c481e1939a4b380332fc249a2f13edf7b51deac6d6bec878b6d1adf5",
+      "sizeBytes": 144931,
+      "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugins/releases/download/plugin-thirdparty.text-reader-v0.1.78/thirdparty.text-reader-0.1.78.plugin.json"
+    },
+    {
+      "pluginId": "thirdparty.map-workshop",
+      "name": "地图工坊",
+      "version": "0.1.78",
+      "hostVersion": "0.1.0",
+      "packageFormat": "shensi-native-extension-v1",
+      "repository": "wu798998264-crypto/shensi-plugin-map-workshop",
+      "sha256": "61ae68fe59c83c554d29bb5f36bc7c3399a20d02bd330f95dee1e5b50de5942f",
+      "sizeBytes": 185760,
+      "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugins/releases/download/plugin-thirdparty.map-workshop-v0.1.78/thirdparty.map-workshop-0.1.78.plugin.json"
+    },
+    {
+      "pluginId": "thirdparty.doubao",
+      "name": "豆包多开",
+      "version": "0.1.78",
+      "hostVersion": "0.1.0",
+      "packageFormat": "shensi-native-extension-v1",
+      "repository": "wu798998264-crypto/shensi-plugin-doubao",
+      "sha256": "243375685871998fa2561c05b5b1856103237caeab439d41beeec1daadaffba5",
+      "sizeBytes": 367366,
+      "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugins/releases/download/plugin-thirdparty.doubao-v0.1.78/thirdparty.doubao-0.1.78.plugin.json"
+    },
+    {
+      "pluginId": "thirdparty.character-chat",
+      "name": "人物会客室",
+      "version": "0.1.78",
+      "hostVersion": "0.1.0",
+      "packageFormat": "shensi-native-extension-v1",
+      "repository": "wu798998264-crypto/shensi-plugin-character-chat",
+      "sha256": "ae2a1488f64c005e34c6e2913661714643a2b699807a1092bb061301af08bb74",
+      "sizeBytes": 57247,
+      "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugins/releases/download/plugin-thirdparty.character-chat-v0.1.78/thirdparty.character-chat-0.1.78.plugin.json"
+    },
+    {
+      "pluginId": "thirdparty.local-h3",
+      "name": "本地 H3",
+      "version": "0.1.78",
+      "hostVersion": "0.1.0",
+      "packageFormat": "shensi-native-extension-v1",
+      "repository": "wu798998264-crypto/shensi-plugin-local-h3",
+      "sha256": "29c4ac19f980b807fae892fb4287f4c15617f83f706698fd191e074276080af5",
+      "sizeBytes": 59287,
+      "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugins/releases/download/plugin-thirdparty.local-h3-v0.1.78/thirdparty.local-h3-0.1.78.plugin.json"
+    },
+    {
+      "pluginId": "thirdparty.depth-explorer",
+      "name": "深度摸索",
+      "version": "0.1.78",
+      "hostVersion": "0.1.0",
+      "packageFormat": "shensi-native-extension-v1",
+      "repository": "wu798998264-crypto/shensi-plugin-depth-explorer",
+      "sha256": "a5de11598ce5f97e4a7e29c67df791d98d4989d6407cd275917db8466eadca71",
+      "sizeBytes": 24908,
+      "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugins/releases/download/plugin-thirdparty.depth-explorer-v0.1.78/thirdparty.depth-explorer-0.1.78.plugin.json"
+    },
+    {
+      "pluginId": "official.nutstore",
+      "name": "坚果云同步",
+      "version": "0.1.78",
+      "hostVersion": "0.1.0",
+      "packageFormat": "shensi-native-extension-v1",
+      "repository": "wu798998264-crypto/shensi-plugin-nutstore",
+      "sha256": "801aa828db235ea611048bb22cd7a5d27099c653683ca4179ce4516631d1ce1c",
+      "sizeBytes": 216261,
+      "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugins/releases/download/plugin-official.nutstore-v0.1.78/official.nutstore-0.1.78.plugin.json"
+    },
+    {
+      "pluginId": "thirdparty.calendar",
+      "name": "日历与待办",
+      "version": "1.0.6",
+      "hostVersion": "0.1.0",
+      "packageFormat": "shensi-script-plugin-v1",
+      "repository": "wu798998264-crypto/shensi-plugins",
+      "sha256": "ae2698914aceccf4c66d1f4ccd23678448007cd436614a6e884324dab4475716",
+      "sizeBytes": 25413,
+      "permissions": [
+        "documents.read",
+        "documents.write",
+        "storage",
+        "ui"
+      ],
+      "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugins/releases/download/plugin-thirdparty.calendar-v1.0.6/thirdparty.calendar-1.0.6.plugin.json"
     }
   ],
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "release-2026",
-    "value": "HCcOkI5tCWbqwbTI1C9KN0SHoBxvEIL-iqoqUyYzHthEbBZX9HayuA3M83EZL2t5AZZVm-SliV79tyz_aHi5AA"
+    "value": "M95QTrmcjV4X0BTx1M7YArYeupGRcpdxTWSnOdQmrFfcTdQSTmZkTlUBStfTdebJRBYZ6D8cnPYqlr2X0T_DDg"
   }
 }
